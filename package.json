@@ -1,0 +1,9 @@
+{
+  "name": "etac-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ETAC - electrical contracting and supplies company website",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
