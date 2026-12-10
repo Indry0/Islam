@@ -18,5 +18,9 @@ vercel --prod   # production
 ```
 **Git**: push to GitHub, then Import Project at vercel.com/new. No build command is needed; Framework Preset: "Other".
 
-## Note
-The contact form currently only shows a thank-you message (same as the original) and does not send data anywhere.
+## Contact form (email to Gmail)
+`api/contact.js` sends form submissions through Resend. Set these in Vercel
+(Project -> Settings -> Environment Variables), then redeploy:
+
+- `RESEND_API_KEY` - from resend.com -> API Keys
+- `CONTACT_TO_EMAIL` - `elalamia.etac@gmail.com`
